@@ -5,7 +5,7 @@
     <title>Объем конуса (вариант 17)</title>
 </head>
 <body>
-    <h1>Вычисление объема конуса</h1>
+    <h1>Вычисление объема конуса (проверка системы изменений)</h1>
     <form method="post">
         <label>Радиус основания (r):</label>
         <input type="number" step="any" name="radius" required><br><br>
